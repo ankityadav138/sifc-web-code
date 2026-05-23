@@ -1,8 +1,8 @@
 import axios from 'axios';
 
 const api = axios.create({
-  // baseURL: `https://sifc-backened-code.onrender.com/api`,
-  baseURL:"http://localhost:5001/api",
+  baseURL: `https://sifc-backened-code.onrender.com/api`,
+  // baseURL:"http://localhost:5001/api",
   timeout: 10000,
 });
 
